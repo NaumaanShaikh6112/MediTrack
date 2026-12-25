@@ -1,0 +1,26 @@
+# Compiled Java files
+*.class
+out/
+bin/
+build/
+target/
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IDE / Editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS / Temp / Runtime data
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+data/
